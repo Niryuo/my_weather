@@ -4,11 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Погода в городе</title>
-    <!-- Подключение Bootstrap CSS -->
     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Подключение иконок Font Awesome -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-    <!-- Подключение шрифта Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
     <style>
         /* Основные стили */
@@ -28,7 +25,6 @@
         h1, h2, h3 {
             color: #333;
         }
-        /* Стили формы и кнопки */
         .input-group-append button {
             background-color: #2e74b2;
             border: none;
@@ -39,7 +35,6 @@
         .input-group-append button:hover {
             background-color: #1c4c7f;
         }
-        /* Дополнительные стили для погодных данных */
         .weather-details img {
             width: 60px;
             height: 60px;
